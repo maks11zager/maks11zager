@@ -37,3 +37,4 @@ is either good enough to act on or it is not.
 Moving my day to day further toward engineering: better test discipline on data pipelines, and
 getting more comfortable reading other people's systems before changing them.
 
+
