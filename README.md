@@ -27,10 +27,10 @@ is either good enough to act on or it is not.
 
 | Repo | What it does |
 |---|---|
-| [visible-check](../../visible-check) | Answers whether a string is genuinely visible to a visitor, via CDP and computed styles, instead of trusting a grep over HTML |
-| [video-shot-picker](../../video-shot-picker) | Ranks a video's shots by measured motion, so a background clip is chosen with a number rather than by eye |
-| [audit-claude](../../audit-claude) | Mines my own Claude Code session transcripts to find where my setup repeatedly wastes time, then reports it with evidence |
-| [claude-verifier](../../claude-verifier) | A read only subagent whose only job is to try to disprove the claim that a change is live |
+| [visible-check](https://github.com/maks11zager/visible-check) | Answers whether a string is genuinely visible to a visitor, via CDP and computed styles, instead of trusting a grep over HTML |
+| [video-shot-picker](https://github.com/maks11zager/video-shot-picker) | Ranks a video's shots by measured motion, so a background clip is chosen with a number rather than by eye |
+| [audit-claude](https://github.com/maks11zager/audit-claude) | Mines my own Claude Code session transcripts to find where my setup repeatedly wastes time, then reports it with evidence |
+| [claude-verifier](https://github.com/maks11zager/claude-verifier) | A read only subagent whose only job is to try to disprove the claim that a change is live |
 
 ### Currently learning
 
